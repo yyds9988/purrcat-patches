@@ -1,0 +1,14 @@
+{
+  "versionCode": 26,
+  "versionName": "1.0.7",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc25-to-vc26.vcdiff",
+  "sha256": "ea23358fccb1be3b9d2778a824d628de5f9d2a403e46e297213ac5aad6d1302c",
+  "notes": "vc26：Codex/Pi 双协议直连、纯聊天页同款样式、Google AI Studio 预设",
+  "patches": [
+    {
+      "fromVersionCode": 25,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc25-to-vc26.vcdiff",
+      "sha256": "ea23358fccb1be3b9d2778a824d628de5f9d2a403e46e297213ac5aad6d1302c"
+    }
+  ]
+}
