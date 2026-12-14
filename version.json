@@ -1,28 +1,28 @@
 {
-  "versionCode": 29,
+  "versionCode": 30,
   "versionName": "1.0.7",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part0",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part0",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part1",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part2",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part3",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part4"
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part0",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part1",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part2",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part3",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part4"
   ],
-  "sha256": "01a3aca875aa5f4474949d58496aefbaa8cf8a3c28ed01133c85e05a7d3b2047",
-  "notes": "vc29：FileProvider补丁安装修复、选Chat走Chat/Codex禁用web_search/Pi回退修复、聊天窗口统一+设置选模式、QuickJS沙箱、文心老师卡片字幕、笔记书籍目录、Chatbox式渲染HTML预览",
+  "sha256": "875778523bbe979cbca7afb3f465f3389a2c83a9c9a8b92fe186187396697daa",
+  "notes": "vc30：普通聊天FreeHand极简驱动（短提示词+唯一QuickJS工具+自管上下文+每轮计量）；冲浪模式（宠物看屏幕、看客评论家气泡、Edge朗读、拖动贴边、嘴跟朗读）",
   "patches": [
     {
-      "fromVersionCode": 28,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part0",
+      "fromVersionCode": 29,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part0",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part1",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part2",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part3",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc28-to-vc29.vcdiff.b64.part4"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part1",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part2",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part3",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part4"
       ],
-      "sha256": "01a3aca875aa5f4474949d58496aefbaa8cf8a3c28ed01133c85e05a7d3b2047"
+      "sha256": "875778523bbe979cbca7afb3f465f3389a2c83a9c9a8b92fe186187396697daa"
     }
   ]
 }
