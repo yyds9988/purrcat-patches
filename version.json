@@ -1,28 +1,36 @@
 {
-  "versionCode": 30,
+  "versionCode": 31,
   "versionName": "1.0.7",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part0",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part0",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part1",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part2",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part3",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part4"
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part0",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part1",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part2",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part3",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part4",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part5",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part6",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part7",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part8"
   ],
-  "sha256": "875778523bbe979cbca7afb3f465f3389a2c83a9c9a8b92fe186187396697daa",
-  "notes": "vc30：普通聊天FreeHand极简驱动（短提示词+唯一QuickJS工具+自管上下文+每轮计量）；冲浪模式（宠物看屏幕、看客评论家气泡、Edge朗读、拖动贴边、嘴跟朗读）",
+  "sha256": "4b8de541957e472e563d903d6f31353bbf7790429896093e5c28a476312e1405",
+  "notes": "vc31：本地视觉mmproj配对、普通聊天发图走本地、冲浪本地/在线选择、宠物眼睛双皮肤修复点按不关、云朵思考气泡",
   "patches": [
     {
-      "fromVersionCode": 29,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part0",
+      "fromVersionCode": 30,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part0",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part1",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part2",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part3",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc29-to-vc30.vcdiff.b64.part4"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part1",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part2",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part3",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part4",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part5",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part6",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part7",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc30-to-vc31.vcdiff.b64.part8"
       ],
-      "sha256": "875778523bbe979cbca7afb3f465f3389a2c83a9c9a8b92fe186187396697daa"
+      "sha256": "4b8de541957e472e563d903d6f31353bbf7790429896093e5c28a476312e1405"
     }
   ]
 }
