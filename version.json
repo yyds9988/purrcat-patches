@@ -1,49 +1,46 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.9",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part0",
+  "versionCode": 34,
+  "versionName": "1.0.10",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part0",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part1",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part2",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part3",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part4",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part5",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part6",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part7",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part8"
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part0",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part1",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part2",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part3",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part4",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part5"
   ],
-  "sha256": "7ab8d405b9b20ddf03464d11a0d3cf40fd6b963807c2767d9d32356d35f0001b",
-  "notes": "vc33：检查更新改多源取最高版（raw/gh-proxy/statically/jsDelivr 并发读清单），修 jsDelivr 缓存过期清单报已是最新；补丁分片下载失败自动换镜像源。含 vc32 上下文与输出大小手动填写。",
+  "sha256": "c352e82b43807cb7e800176c960b4d5dfe34563273a9ea0c11824270ac4bafd1",
+  "notes": "vc34：上下文与输出大小改按服务商+模型隔离填写，每个模型单独填，旧全局值停用不再串模型；设置里先选模型再填，填过的模型带勾。",
   "patches": [
     {
-      "fromVersionCode": 31,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc31-to-vc33.vcdiff.b64.part0",
+      "fromVersionCode": 32,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc31-to-vc33.vcdiff.b64.part0",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc31-to-vc33.vcdiff.b64.part1",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc31-to-vc33.vcdiff.b64.part2",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc31-to-vc33.vcdiff.b64.part3",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc31-to-vc33.vcdiff.b64.part4",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc31-to-vc33.vcdiff.b64.part5"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part1",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part2",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part3",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part4",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part5",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part6",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part7",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc34.vcdiff.b64.part8"
       ],
-      "sha256": "7ab8d405b9b20ddf03464d11a0d3cf40fd6b963807c2767d9d32356d35f0001b"
+      "sha256": "c352e82b43807cb7e800176c960b4d5dfe34563273a9ea0c11824270ac4bafd1"
     },
     {
-      "fromVersionCode": 32,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part0",
+      "fromVersionCode": 33,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part0",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part1",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part2",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part3",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part4",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part5",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part6",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part7",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc32-to-vc33.vcdiff.b64.part8"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part1",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part2",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part3",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part4",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc34.vcdiff.b64.part5"
       ],
-      "sha256": "7ab8d405b9b20ddf03464d11a0d3cf40fd6b963807c2767d9d32356d35f0001b"
+      "sha256": "c352e82b43807cb7e800176c960b4d5dfe34563273a9ea0c11824270ac4bafd1"
     }
   ]
 }
