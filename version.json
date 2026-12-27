@@ -10,6 +10,19 @@
   "notes": "vc35：适配 Pirten（强制 Responses 直连、自动去图、失败不切本地网关、不测活、上下文封顶 250K）。",
   "patches": [
     {
+      "fromVersionCode": 33,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc35.vcdiff.b64.part0",
+      "patchParts": [
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc35.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc35.vcdiff.b64.part1",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc35.vcdiff.b64.part2",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc35.vcdiff.b64.part3",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc35.vcdiff.b64.part4",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc35.vcdiff.b64.part5"
+      ],
+      "sha256": "50714f0ff3ca6195748cec4967a0708506d540fec17c40f81329dd90887a1683"
+    },
+    {
       "fromVersionCode": 34,
       "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc35.vcdiff.b64.part0",
       "patchParts": [
