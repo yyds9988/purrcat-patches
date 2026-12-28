@@ -1,121 +1,149 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.18",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc42.vcdiff.b64.part00",
+  "versionCode": 43,
+  "versionName": "1.0.19",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part00",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc42.vcdiff.b64.part00"
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part00",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part01",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part02",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part03",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part04",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part05"
   ],
-  "sha256": "7250ea0911c8d8eef6ac4f1444f42bd5a27e6e892c50b316c260db6f8b8ab32c",
-  "notes": "vc42：打通Pi。旧Pi不展开models.json的$ENV占位Key、auth.json旧solbraid条目盖Key致401，改overlay写真实Key(0600)。",
+  "sha256": "5f15a6d598b47c688cb544d8171ac06b58116e6f5919c9188400d28c2f49b0d2",
+  "notes": "vc43：Pi RPC握手get_state超时20秒改120秒（proot冷启动）、超时清掉半启动进程、握手失败不再误切网关、报错带Pi输出。",
   "patches": [
     {
       "fromVersionCode": 33,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc42.vcdiff.b64.part00",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc43.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc42.vcdiff.b64.part00",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc42.vcdiff.b64.part01",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc42.vcdiff.b64.part02",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc42.vcdiff.b64.part03",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc42.vcdiff.b64.part04"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc43.vcdiff.b64.part04",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc33-to-vc43.vcdiff.b64.part05"
       ],
-      "patchSizeBytes": 7254292
+      "patchSizeBytes": 7823556
     },
     {
       "fromVersionCode": 34,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc42.vcdiff.b64.part00",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc43.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc42.vcdiff.b64.part00",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc42.vcdiff.b64.part01",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc42.vcdiff.b64.part02",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc42.vcdiff.b64.part03",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc42.vcdiff.b64.part04",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc42.vcdiff.b64.part05"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc43.vcdiff.b64.part04",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc34-to-vc43.vcdiff.b64.part05"
       ],
-      "patchSizeBytes": 7989884
+      "patchSizeBytes": 7843308
     },
     {
       "fromVersionCode": 35,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc42.vcdiff.b64.part00",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc43.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc42.vcdiff.b64.part00",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc42.vcdiff.b64.part01",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc42.vcdiff.b64.part02",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc42.vcdiff.b64.part03",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc42.vcdiff.b64.part04",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc42.vcdiff.b64.part05"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc43.vcdiff.b64.part04",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc35-to-vc43.vcdiff.b64.part05"
       ],
-      "patchSizeBytes": 7942432
+      "patchSizeBytes": 7791692
     },
     {
       "fromVersionCode": 36,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc42.vcdiff.b64.part00",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc43.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc42.vcdiff.b64.part00",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc42.vcdiff.b64.part01",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc42.vcdiff.b64.part02",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc42.vcdiff.b64.part03",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc42.vcdiff.b64.part04"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc43.vcdiff.b64.part04",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc36-to-vc43.vcdiff.b64.part05"
       ],
-      "patchSizeBytes": 7492972
+      "patchSizeBytes": 7895960
     },
     {
       "fromVersionCode": 37,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc42.vcdiff.b64.part00",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc43.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc42.vcdiff.b64.part00",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc42.vcdiff.b64.part01",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc42.vcdiff.b64.part02",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc42.vcdiff.b64.part03",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc42.vcdiff.b64.part04",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc42.vcdiff.b64.part05"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc37-to-vc43.vcdiff.b64.part04"
       ],
-      "patchSizeBytes": 7750952
+      "patchSizeBytes": 6988452
     },
     {
       "fromVersionCode": 38,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc42.vcdiff.b64.part00",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc43.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc42.vcdiff.b64.part00",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc42.vcdiff.b64.part01",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc42.vcdiff.b64.part02",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc42.vcdiff.b64.part03",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc42.vcdiff.b64.part04"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc43.vcdiff.b64.part04",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc38-to-vc43.vcdiff.b64.part05"
       ],
-      "patchSizeBytes": 7235736
+      "patchSizeBytes": 7717908
     },
     {
       "fromVersionCode": 39,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part00",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part00",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part01",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part02",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part03",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part04",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part05",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part06",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part07",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc42.vcdiff.b64.part08"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part04",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part05",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part06",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part07",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc39-to-vc43.vcdiff.b64.part08"
       ],
-      "patchSizeBytes": 12375896
+      "patchSizeBytes": 12799580
     },
     {
       "fromVersionCode": 40,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc42.vcdiff.b64.part00",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc43.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc42.vcdiff.b64.part00",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc42.vcdiff.b64.part01",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc42.vcdiff.b64.part02"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc43.vcdiff.b64.part04",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc40-to-vc43.vcdiff.b64.part05"
       ],
-      "patchSizeBytes": 4495588
+      "patchSizeBytes": 7648628
     },
     {
       "fromVersionCode": 41,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc42.vcdiff.b64.part00",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc43.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc42.vcdiff.b64.part00"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc43.vcdiff.b64.part04",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc41-to-vc43.vcdiff.b64.part05"
       ],
-      "patchSizeBytes": 91892
+      "patchSizeBytes": 7734128
+    },
+    {
+      "fromVersionCode": 42,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part00",
+      "patchParts": [
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part01",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part02",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part03",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part04",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc42-to-vc43.vcdiff.b64.part05"
+      ],
+      "patchSizeBytes": 7738656
     }
   ]
 }
