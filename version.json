@@ -1,22 +1,22 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.23",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc46-to-vc47.vcdiff.b64.part00",
+  "versionCode": 48,
+  "versionName": "1.0.24",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc47-to-vc48.vcdiff.b64.part00",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc46-to-vc47.vcdiff.b64.part00",
-    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc46-to-vc47.vcdiff.b64.part01"
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc47-to-vc48.vcdiff.b64.part00",
+    "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc47-to-vc48.vcdiff.b64.part01"
   ],
-  "sha256": "9c664d4c8d7874062668aa1988dd7503d5d63d40b612df34362c4083e5f3fe9c",
-  "notes": "vc47：Freepi直连429窄修（引擎重试降0、429先60/120秒长退避重试直连再切网关、跳标题生成与子代理并行调用）；聊天界面未动。",
+  "sha256": "e5d4ef1654f8a7c941ba412526eb983911bc997b3dad05db91aeccd91c9e5387",
+  "notes": "vc48：彻底移除视觉副手（调用/设置入口/注入/Notice）、像素规格与真彩色字符画转码、Pirten专属逻辑（HANDOFF/次数/封顶/强制直连/去图）；发图原样带图，freepi 429逻辑保留；聊天界面未动。",
   "patches": [
     {
-      "fromVersionCode": 46,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc46-to-vc47.vcdiff.b64.part00",
+      "fromVersionCode": 47,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc47-to-vc48.vcdiff.b64.part00",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc46-to-vc47.vcdiff.b64.part00",
-        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc46-to-vc47.vcdiff.b64.part01"
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc47-to-vc48.vcdiff.b64.part00",
+        "https://cdn.jsdelivr.net/gh/yyds9988/purrcat-patches@main/PurrCat-vc47-to-vc48.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 7728896
+      "patchSizeBytes": 7804512
     }
   ]
 }
